@@ -1,0 +1,92 @@
+# Everything on the profile comes from this file plus data/*.json.
+# Edit, commit, and the "build profile" workflow re-renders the cards.
+
+login = "abinkumar2006"
+timezone = "Asia/Kolkata"
+
+# stack: icon names are keys in scripts/icons.json
+stack = [
+  ["JavaScript", "javascript"], ["Python", "python"], ["Java", "java"], ["C#", "csharp"],
+  ["React", "react"], ["Node.js", "nodejs"], ["Express", "express"], ["Three.js", "threejs"],
+  ["Tailwind", "tailwind"], ["FastAPI", "fastapi"], ["Spring Boot", "springboot"], ["PostgreSQL", "postgresql"],
+  ["MongoDB", "mongodb"], ["Supabase", "supabase"], ["Docker", "docker"], ["Unity", "unity"],
+]
+
+[hero]
+name = "ABIN"                      # drawn in squares, keep it short (4-6 letters)
+tagline = "Full stack developer building AI & AR products"
+meta = ["Chennai, India", "founder @ DevQora", "B.Tech IT, Sathyabama '28"]
+
+# about: newest first. date = YYYY-MM-DD, YYYY-MM or YYYY.
+# Recent dates show as "today", "this week", "last week"; older ones as "Oct 2026" or "2024".
+[[about]]
+date = "2026-12-15"
+msg = "shipping SAFE SENSE, an AI safety platform, to Render + Neon"
+
+[[about]]
+date = "2026-12-11"
+msg = "building JarvisEduAR, an AR study assistant, for my capstone"
+
+[[about]]
+date = "2026-12-03"
+msg = "wiring DevQora's JARVIS engine: AI builds, I approve"
+
+[[about]]
+date = "2026-10-02"
+msg = "shipped 3 full-stack apps: TaskFlow, PenCraft and an e-store"
+
+[[about]]
+date = "2026-07-20"
+msg = "built sites for local shops: Sri Balaji Mobiles, Idhayam Store"
+
+[[about]]
+date = "2025"
+msg = "founded DevQora, an AI-operated web development agency"
+
+[[about]]
+date = "2024"
+msg = "init: B.Tech IT at Sathyabama, Chennai"
+
+[[projects]]
+repo = "safesense"
+desc = "AI community-safety platform: a 0-100 safety score for any place and hour, plus SOS, Guardian Circle and live tracking."
+lang = "Java"
+tags = ["Spring Boot", "React", "PostgreSQL"]
+
+[[projects]]
+repo = "E-COMMERCE-PLATFORM"
+desc = "Full-stack store with search, cart, checkout, order tracking and a role-based admin dashboard."
+lang = "JavaScript"
+tags = ["React", "Express", "MongoDB"]
+
+[[projects]]
+repo = "Taskflow-main"
+desc = "Task manager with JWT auth, priorities, overdue tracking and real-time updates over Socket.IO."
+lang = "JavaScript"
+tags = ["React", "PostgreSQL", "Socket.IO"]
+
+[[projects]]
+repo = "Blog-Platform"
+desc = "PenCraft: a MERN blogging platform with live Markdown preview, tag filters and comments."
+lang = "JavaScript"
+tags = ["React", "Express", "MongoDB"]
+
+[[links]]
+label = "Instagram"
+icon = "instagram"
+url = "https://instagram.com/_abxn_x_"
+
+[[links]]
+label = "GitHub"
+icon = "github"
+url = "https://github.com/abinkumar2006"
+
+[[links]]
+label = "LinkedIn"
+icon = "linkedin"
+url = "https://www.linkedin.com/in/abin-kumar-m-2b4a1633a"
+
+[[links]]
+label = "Email"
+icon = "gmail"
+url = "mailto:abinkumarmuruganatham2006@gmail.com"
